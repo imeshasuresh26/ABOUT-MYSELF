@@ -96,7 +96,14 @@ A web development project showcasing exotic fruits and vegetables through a user
 **Explore my repositories to know more about my work!**
 
 ---
+### Event Organization – Cook for the Code
 
+Organized and coordinated **"Cook for the Code"**, a fun-filled, technology-themed college event at Saveetha Engineering College.
+
+- Contributed to event planning, coordination, and execution.
+- Collaborated with student coordinators to ensure smooth event management.
+- Combined programming concepts with a creative kitchen-themed experience.
+- Strengthened my leadership, teamwork, communication, and organizational skills through the experience.
 ## Academic Achievements
 
 - Secured **96%** in Class 10.
