@@ -63,6 +63,7 @@ I believe continuous learning is essential in the technology field. I actively p
 <img width="895" height="692" alt="Screenshot 2026-10-31 154857" src="https://github.com/user-attachments/assets/d8d0b1eb-d397-46e1-a5cb-f16657d4b9de" />
 <img width="871" height="677" alt="Screenshot 2026-09-09 001412" src="https://github.com/user-attachments/assets/4868704a-b902-40f7-8152-9dfac713bbfd" />
 <img width="932" height="725" alt="Screenshot 2026-10-31 171018" src="https://github.com/user-attachments/assets/fc3b0df2-875d-43ba-b221-9d563c9025ea" />
+<img width="796" height="617" alt="Screenshot 2026-11-20 130626" src="https://github.com/user-attachments/assets/5bc04cbc-c568-47f8-9919-ed647de64272" />
 
 ---
 
